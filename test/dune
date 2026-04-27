@@ -1,0 +1,9 @@
+(library
+ (name test_helpers)
+ (modules test_helpers)
+ (libraries prover))
+
+(tests
+ (names test_core test_rules test_proof_state test_tactics test_integration)
+ (modules test_core test_rules test_proof_state test_tactics test_integration)
+ (libraries prover test_helpers))

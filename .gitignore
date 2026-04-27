@@ -1,0 +1,16 @@
+_build/
+
+# Local editor and OS files
+.DS_Store
+*.swp
+*.swo
+
+# Local OPAM switches
+_opam/
+
+# Reference material kept locally, not published with the source repo
+theorem_prover.pdf
+
+# Local planning notes
+PLAN.md
+PROGRESS.md
